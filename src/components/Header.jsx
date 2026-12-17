@@ -18,6 +18,14 @@ export default function Header() {
           >
             Éléments
           </NavLink>
+          <NavLink
+            to="/graph"
+            className={({ isActive }) =>
+              isActive ? 'text-ink' : 'transition-colors hover:text-ink'
+            }
+          >
+            Graphe
+          </NavLink>
           <a href="#about" className="transition-colors hover:text-ink">
             À propos
           </a>
