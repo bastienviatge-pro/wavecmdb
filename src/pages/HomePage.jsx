@@ -1,7 +1,5 @@
 import { items, relations } from '../data/cmdb'
-import CiCard from '../components/CiCard'
-
-const sortedItems = [...items].sort((a, b) => a.id.localeCompare(b.id))
+import GraphView from '../components/GraphView'
 
 const stats = [
   { label: 'CI référencés', value: items.length },
@@ -45,10 +43,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {sortedItems.map((item) => (
-            <CiCard key={item.id} item={item} />
-          ))}
+        <div className="mt-10">
+          <GraphView />
         </div>
       </section>
     </>
